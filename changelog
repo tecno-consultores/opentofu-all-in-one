@@ -1,0 +1,79 @@
+* commit 0bd663020cc0d17470caed59b54e11dd568556d7 (HEAD -> main, origin/main, origin/HEAD)
+| Author: Jesus Palencia <sinfallas@gmail.com>
+| Date:   Sun Sep 20 14:53:32 2026 -0400
+| 
+|     * update
+| 
+* commit a453e188ac7b0a36267c5dc9fbbdbbbcf02c8433
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 10:16:06 2026 -0400
+| 
+|     Revise README with project details and instructions
+|     
+|     Updated README to include detailed project description, tools, quick start guide, and support information.
+| 
+* commit 0cadd7fd06ea360dbcd7b97f9d2034b73709e628
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 10:02:13 2026 -0400
+| 
+|     Update docker-compose.yml
+| 
+* commit 3df2b2ab910925d450e7fa17f29ca66135c2fbae
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:47:07 2026 -0400
+| 
+|     Create build
+| 
+* commit 8b8943f3f52b2b73de4b0158b9c8a0897d0c30b0
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:46:16 2026 -0400
+| 
+|     Add docker-compose.yml for opentofu service setup
+| 
+* commit 9f8320eb128df8dd9d3f3eb007a08cabfd66af63
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:43:54 2026 -0400
+| 
+|     Add Dockerfile for application setup with dependencies
+| 
+* commit 21f0648a6d890ead2ac722a9d54d0dae3b38ef5a
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:42:51 2026 -0400
+| 
+|     Add entrypoint script for Semaphore server setup
+| 
+* commit 9ef28c64515f392d91e87d890aa295985fad3094
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:42:24 2026 -0400
+| 
+|     Add AWS configuration script
+| 
+* commit 5bc6cc2d258d0ea979ed9c7606cb4208b3f3cd3a
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:42:01 2026 -0400
+| 
+|     Add initial configuration for SQLite and settings
+| 
+* commit 522067449a4bdeae77fd42ede1830adf5b6575f3
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:09:31 2026 -0400
+| 
+|     Add Jesús Palencia to AUTHORS file
+| 
+* commit aeb8e487e77bb3e3581715d634b28889e06bfc57
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:09:11 2026 -0400
+| 
+|     Add .dockerignore to exclude unnecessary files
+| 
+* commit 6b9d75f4b6e4b5b4fd06399154e2f7098ce0bda6
+| Author: Sinfallas <sinfallas@yahoo.com>
+| Date:   Tue Aug 18 09:08:55 2026 -0400
+| 
+|     Add .gitignore file for Terraform and IDE files
+| 
+* commit 90ed3401ef78d0d713d13f390495efb5d00f11e6
+  Author: Sinfallas <sinfallas@yahoo.com>
+  Date:   Tue Aug 18 09:07:51 2026 -0400
+  
+      Initial commit
