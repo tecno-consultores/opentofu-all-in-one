@@ -60,3 +60,6 @@ You can run it inside the container to quickly validate your credentials and ide
 * **Maintainer:** Jesús Palencia (sinfallas@gmail.com)
 * **License:** GPL-2
 * **Docker Hub:** [sinfallas/terraform-all-in-one](https://hub.docker.com/r/sinfallas/opentofu-all-in-one)
+
+
+Copyright (C) 2026 Jesus Palencia <sinfallas@gmail.com> (Creado en Tecno Consultores)
