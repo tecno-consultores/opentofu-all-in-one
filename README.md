@@ -5,6 +5,8 @@
 
 An Ubuntu-based Docker image designed for DevOps, CI/CD, and Infrastructure as Code (IaC) environments. It integrates essential tools into a single container, such as **Opentofu**, **AWS CLI**, **Google Cloud CLI**, **Ansible**, and a graphical management interface via **SemaphoreUI**.
 
+> **Looking for the lightweight, non-root (`10001:10001`), multi-arch QA-11X Rule Zero image (`tofu`, `tflint`, `conftest`)?** See [`sinfallas/base-opentofu`](README-base.md) (`Dockerfile-base`).
+
 ---
 
 ## 🛠️ Included Tools & Packages
